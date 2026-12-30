@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Wasupmacuz
-- 👀 I’m interested in machine learning, game development, application development, programmatic approximations of constants, and algorithm optimization.
-- 🌱 Currently working with Python, VBA, and SQL
+- 👀 I’m interested in algorithm optimization, machine learning, application development, game development, and programmatic approximations of constants.
+- 🌱 Currently working with Python, PHP, VBA, Java, and SQL
 - 💞️ I’m looking to collaborate in game jams.
 - 📫 Send me a message at wasupmacuz@gmail.com
 
